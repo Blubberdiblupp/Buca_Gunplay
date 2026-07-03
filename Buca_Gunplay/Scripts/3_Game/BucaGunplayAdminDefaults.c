@@ -1,4 +1,4 @@
-﻿class BucaGunplayAdminDefaults
+class BucaGunplayAdminDefaults
 {
 	static void FillMissingDefaults(BucaGunplayAdminConfig config)
 	{
@@ -263,6 +263,8 @@
 		AddDefaultAttachmentTier(config, "BC_HK417_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentTier(config, "BC_HKG28_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentTier(config, "BC_HKPSG1_Magazine", "StandardMag_Neutral");
+		AddDefaultAttachmentTier(config, "BC_DustCover_FNFAL_DustCover", "LightOptic_T1");
+		AddDefaultAttachmentTier(config, "BC_DustCover_RPK16_DustCover", "LightOptic_T1");
 		AddDefaultAttachmentTier(config, "BC_Hndgrd_BC_FNFAL_Tactical_Handguard_Black", "Handguard_T2");
 		AddDefaultAttachmentTier(config, "BC_Hndgrd_BC_FNFAL_Wooden_Handguard", "Handguard_T2");
 		AddDefaultAttachmentTier(config, "BC_Hndgrd_GEVAR_Black", "Handguard_T2");
@@ -312,7 +314,10 @@
 		AddDefaultAttachmentTier(config, "BC_PKM_Magazine", "HighCap_Heavy");
 		AddDefaultAttachmentTier(config, "BC_PKP_Magazine", "HighCap_Heavy");
 		AddDefaultAttachmentTier(config, "BC_PMAG_SR25_RSASS_Magazine", "StandardMag_Neutral");
+		AddDefaultAttachmentTier(config, "BC_Revolver50_Cylinder", "StandardMag_Neutral");
+		AddDefaultAttachmentTier(config, "BC_Revolver50_Ejector", "StandardMag_Neutral");
 		AddDefaultAttachmentTier(config, "BC_Rogue_Magazine", "StandardMag_Neutral");
+		AddDefaultAttachmentTier(config, "BC_Rsh12_Cylinder", "StandardMag_Neutral");
 		AddDefaultAttachmentTier(config, "BC_SCARH_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentTier(config, "BC_Scout_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentTier(config, "BC_SigMPX_Magazine", "StandardMag_Neutral");
@@ -584,6 +589,8 @@
 		AddDefaultAttachmentStatFromTier(config, "BC_HK417_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentStatFromTier(config, "BC_HKG28_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentStatFromTier(config, "BC_HKPSG1_Magazine", "StandardMag_Neutral");
+		AddDefaultAttachmentStatFromTier(config, "BC_DustCover_FNFAL_DustCover", "LightOptic_T1");
+		AddDefaultAttachmentStatFromTier(config, "BC_DustCover_RPK16_DustCover", "LightOptic_T1");
 		AddDefaultAttachmentStatFromTier(config, "BC_Hndgrd_BC_FNFAL_Tactical_Handguard_Black", "Handguard_T2");
 		AddDefaultAttachmentStatFromTier(config, "BC_Hndgrd_BC_FNFAL_Wooden_Handguard", "Handguard_T2");
 		AddDefaultAttachmentStatFromTier(config, "BC_Hndgrd_GEVAR_Black", "Handguard_T2");
@@ -633,7 +640,10 @@
 		AddDefaultAttachmentStatFromTier(config, "BC_PKM_Magazine", "HighCap_Heavy");
 		AddDefaultAttachmentStatFromTier(config, "BC_PKP_Magazine", "HighCap_Heavy");
 		AddDefaultAttachmentStatFromTier(config, "BC_PMAG_SR25_RSASS_Magazine", "StandardMag_Neutral");
+		AddDefaultAttachmentStatFromTier(config, "BC_Revolver50_Cylinder", "StandardMag_Neutral");
+		AddDefaultAttachmentStatFromTier(config, "BC_Revolver50_Ejector", "StandardMag_Neutral");
 		AddDefaultAttachmentStatFromTier(config, "BC_Rogue_Magazine", "StandardMag_Neutral");
+		AddDefaultAttachmentStatFromTier(config, "BC_Rsh12_Cylinder", "StandardMag_Neutral");
 		AddDefaultAttachmentStatFromTier(config, "BC_SCARH_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentStatFromTier(config, "BC_Scout_Magazine", "StandardMag_Neutral");
 		AddDefaultAttachmentStatFromTier(config, "BC_SigMPX_Magazine", "StandardMag_Neutral");

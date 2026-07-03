@@ -1,4 +1,11 @@
-﻿class BucaNetworkOptimizer
+/**
+ * BucaNetworkOptimizer.c - hardcoded gunplay recalculation filter.
+ * 
+ * Only truly cosmetic items are filtered (wraps, camo, slings).
+ * All gameplay-relevant attachments trigger recalculation.
+ */
+
+class BucaNetworkOptimizer
 {
 	protected static ref BucaNetworkOptimizer m_Instance;
 	

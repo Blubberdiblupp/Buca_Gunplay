@@ -1,4 +1,4 @@
-﻿/**
+/**
  * BucaWeaponStatsManager.c - hardcoded tier-based attachment stats.
  *
  * Lower Recoil/Sway is better. Higher ADS/Precision is better.

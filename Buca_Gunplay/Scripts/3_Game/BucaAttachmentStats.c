@@ -1,4 +1,4 @@
-﻿class BucaAttachmentStats
+class BucaAttachmentStats
 {
 	protected static ref map<string, string> m_SlotTierFallbacks;
 	

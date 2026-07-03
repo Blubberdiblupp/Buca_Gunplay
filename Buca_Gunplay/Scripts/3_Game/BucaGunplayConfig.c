@@ -1,4 +1,4 @@
-﻿class BucaTierEffect
+class BucaTierEffect
 {
 	string Category;
 	string Tier;
@@ -370,6 +370,8 @@ class BucaGunplayConfig
 		SetAttachmentTier("BC_HK417_Magazine", "StandardMag_Neutral");
 		SetAttachmentTier("BC_HKG28_Magazine", "StandardMag_Neutral");
 		SetAttachmentTier("BC_HKPSG1_Magazine", "StandardMag_Neutral");
+		SetAttachmentTier("BC_DustCover_FNFAL_DustCover", "LightOptic_T1");
+		SetAttachmentTier("BC_DustCover_RPK16_DustCover", "LightOptic_T1");
 		SetAttachmentTier("BC_Hndgrd_BC_FNFAL_Tactical_Handguard_Black", "Handguard_T2");
 		SetAttachmentTier("BC_Hndgrd_BC_FNFAL_Wooden_Handguard", "Handguard_T2");
 		SetAttachmentTier("BC_Hndgrd_GEVAR_Black", "Handguard_T2");
@@ -419,7 +421,10 @@ class BucaGunplayConfig
 		SetAttachmentTier("BC_PKM_Magazine", "HighCap_Heavy");
 		SetAttachmentTier("BC_PKP_Magazine", "HighCap_Heavy");
 		SetAttachmentTier("BC_PMAG_SR25_RSASS_Magazine", "StandardMag_Neutral");
+		SetAttachmentTier("BC_Revolver50_Cylinder", "StandardMag_Neutral");
+		SetAttachmentTier("BC_Revolver50_Ejector", "StandardMag_Neutral");
 		SetAttachmentTier("BC_Rogue_Magazine", "StandardMag_Neutral");
+		SetAttachmentTier("BC_Rsh12_Cylinder", "StandardMag_Neutral");
 		SetAttachmentTier("BC_SCARH_Magazine", "StandardMag_Neutral");
 		SetAttachmentTier("BC_Scout_Magazine", "StandardMag_Neutral");
 		SetAttachmentTier("BC_SigMPX_Magazine", "StandardMag_Neutral");
