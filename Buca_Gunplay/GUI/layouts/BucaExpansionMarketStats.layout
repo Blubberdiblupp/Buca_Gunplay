@@ -1,0 +1,257 @@
+ImageWidgetClass BucaExpansionMarketStats {
+ visible 1
+ clipchildren 0
+ ignorepointer 1
+ color 0 0 0 0.68
+ size 394 94
+ halign center_ref
+ valign bottom_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ scaled 1
+ mode blend
+ {
+  ImageWidgetClass tier {
+   visible 1
+   ignorepointer 1
+   color 0 0 0 0.92
+   position 5 5
+   size 384 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   mode blend
+   {
+    TextWidgetClass tier_label {
+     ignorepointer 1
+     color 0.6863 0.5804 0.2588 1
+     position 5 0
+     size 54 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "Tier:"
+     font "gui/fonts/etelkatextpro14"
+     "text valign" center
+    }
+    TextWidgetClass tier_value {
+     ignorepointer 1
+     position 64 0
+     size 315 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "-"
+     font "gui/fonts/etelkatextpro14"
+     "text halign" right
+     "text valign" center
+    }
+   }
+  }
+  ImageWidgetClass recoil {
+   visible 1
+   ignorepointer 1
+   color 0 0 0 0.92
+   position 5 28
+   size 187 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   mode blend
+   {
+    TextWidgetClass recoil_label {
+     ignorepointer 1
+     color 0.6863 0.5804 0.2588 1
+     position 5 0
+     size 76 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "Recoil:"
+     font "gui/fonts/etelkatextpro14"
+     "text valign" center
+    }
+    TextWidgetClass recoil_value {
+     ignorepointer 1
+     position 84 0
+     size 98 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "-"
+     font "gui/fonts/etelkatextpro14"
+     "text halign" right
+     "text valign" center
+    }
+   }
+  }
+  ImageWidgetClass sway {
+   visible 1
+   ignorepointer 1
+   color 0 0 0 0.92
+   position 202 28
+   size 187 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   mode blend
+   {
+    TextWidgetClass sway_label {
+     ignorepointer 1
+     color 0.6863 0.5804 0.2588 1
+     position 5 0
+     size 76 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "Sway:"
+     font "gui/fonts/etelkatextpro14"
+     "text valign" center
+    }
+    TextWidgetClass sway_value {
+     ignorepointer 1
+     position 84 0
+     size 98 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "-"
+     font "gui/fonts/etelkatextpro14"
+     "text halign" right
+     "text valign" center
+    }
+   }
+  }
+  ImageWidgetClass ads {
+   visible 1
+   ignorepointer 1
+   color 0 0 0 0.92
+   position 5 51
+   size 187 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   mode blend
+   {
+    TextWidgetClass ads_label {
+     ignorepointer 1
+     color 0.6863 0.5804 0.2588 1
+     position 5 0
+     size 76 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "ADS:"
+     font "gui/fonts/etelkatextpro14"
+     "text valign" center
+    }
+    TextWidgetClass ads_value {
+     ignorepointer 1
+     position 84 0
+     size 98 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "-"
+     font "gui/fonts/etelkatextpro14"
+     "text halign" right
+     "text valign" center
+    }
+   }
+  }
+  ImageWidgetClass precision {
+   visible 1
+   ignorepointer 1
+   color 0 0 0 0.92
+   position 202 51
+   size 187 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   mode blend
+   {
+    TextWidgetClass precision_label {
+     ignorepointer 1
+     color 0.6863 0.5804 0.2588 1
+     position 5 0
+     size 82 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "Precision:"
+     font "gui/fonts/etelkatextpro14"
+     "text valign" center
+    }
+    TextWidgetClass precision_value {
+     ignorepointer 1
+     position 88 0
+     size 94 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "-"
+     font "gui/fonts/etelkatextpro14"
+     "text halign" right
+     "text valign" center
+    }
+   }
+  }
+  ImageWidgetClass hipfire {
+   visible 1
+   ignorepointer 1
+   color 0 0 0 0.92
+   position 5 74
+   size 187 18
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   mode blend
+   {
+    TextWidgetClass hipfire_label {
+     ignorepointer 1
+     color 0.6863 0.5804 0.2588 1
+     position 5 0
+     size 76 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "Hipfire:"
+     font "gui/fonts/etelkatextpro14"
+     "text valign" center
+    }
+    TextWidgetClass hipfire_value {
+     ignorepointer 1
+     position 84 0
+     size 98 18
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "-"
+     font "gui/fonts/etelkatextpro14"
+     "text halign" right
+     "text valign" center
+    }
+   }
+  }
+ }
+}
